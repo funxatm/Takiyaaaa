@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Kamu Sayang Akuu Enggak 😞💖</title>
+	<link rel="stylesheet" href="style.css">
+</head>
+<body>
+	<!-- Step 1: Input name -->
+	<div class="card" id="nameCard">
+		<h1>HAIII RENNY💕</h1>
+		<p>tulis nama muu dulu yaa sayang kuu 🥰</p>
+		<input type="text" id="nickname" placeholder="contoh: renren, sayyy, bee, cantik kuu" />
+		<button id="submitName">Lanjut 💝</button>
+	</div>
+
+	<!-- Step 2: Minta maaf -->
+	<div class="card" id="apologyCard" style="display: none;">
+		<h1>Aku sayang bangget sama kamu 🥺💖</h1>
+		<p id="apologyText">Kamu sayang bengget enggak sama aku🥺.</p>
+		<div class="btn-group">
+			<button id="yesBtn">Sayang bangget 🥰❤️‍🔥💖❤️‍🔥</button>
+			<button id="noBtn">Enggak 😠😞</button>
+		</div>
+	</div>
+
+	<!-- signature placed under the card(s) -->
+	<div class="footer">
+		Made by
+		<a href="https://www.tiktok.com/@takiyauhuuy" target="_blank" rel="noopener">
+			 @takiyauhuuy
+		</a>
+		💖
+	</div>
+
+	<!-- Popup -->
+	<div class="popup" id="popup">
+		<div class="popup-content">
+			<h2 id="popupTitle"></h2>
+			<p id="popupMsg"></p>
+			<div class="hearts" id="hearts"></div>
+		</div>
+	</div>
+
+	<script src="script.js"></script>
+</body>
+</html>
