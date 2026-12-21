@@ -17,7 +17,7 @@ let nickname = '';
 submitName.addEventListener('click', () => {
   nickname = nicknameInput.value.trim();
   if (!nickname) {
-	alert('Isi dulu nama panggilan kamu yaaa cantik 😳');
+	alert('tulis nama dulu');
 	return;
   }
 
@@ -25,9 +25,9 @@ submitName.addEventListener('click', () => {
   apologyCard.style.display = 'block';
 
   const apologyTitle = apologyCard.querySelector('h1');
-  apologyTitle.textContent = `${nickname}, kaka sayang banggetttt sama kamu 💖💗💗💖`;
+  apologyTitle.textContent = `${nickname}, kmau kaya kntol`;
 
-  apologyText.innerHTML = `kamu sayang enggak.<br>sama aku 🥺`;
+  apologyText.innerHTML = `benar" kaya kontol`;
 });
 
 noBtn.addEventListener('click', () => {
@@ -41,8 +41,8 @@ noBtn.addEventListener('click', () => {
 
 yesBtn.addEventListener('click', () => {
   popup.classList.add('active');
-  popupTitle.textContent = `Makasih yaaaa, ${nickname} 💕`;
-  popupMsg.textContent = `wkwkwkw akuu juga sayang samau kamu, love uuuu 💝✨`;
+  popupTitle.textContent = `Makasih terlah menjadi BPO, ${nickname} 💕`;
+  popupMsg.textContent = `tapi kamu kntol`;
   generateHearts();
   setTimeout(() => {
 	popup.classList.remove('active');
@@ -54,13 +54,17 @@ yesBtn.addEventListener('click', () => {
 });
 
 function generateHearts() {
-  for (let i = 0; i < 12; i++) {
-	const heart = document.createElement('div');
-	heart.className = 'heart';
-	heart.style.left = `${Math.random() * 100 - 50}px`;
-	heart.style.top = `${Math.random() * 40 - 20}px`;
-	heart.style.animationDelay = `${Math.random() * 0.3}s`;
-	heartsContainer.appendChild(heart);
-	setTimeout(() => heart.remove(), 2000);
+  for (let i = 0; i < 15; i++) {
+    const emoji = document.createElement('div');
+
+    emoji.className = 'middle-finger';
+    emoji.textContent = '🖕🏻';
+    
+    emoji.style.left = `${Math.random() * 300 - 150}px`;
+    emoji.style.top = `${Math.random() * 80 - 40}px`;
+    emoji.style.animationDelay = `${Math.random() * 0.3}s`;
+
+    heartsContainer.appendChild(emoji);
+
+    setTimeout(() => emoji.remove(), 2000);
   }
-}
