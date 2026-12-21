@@ -52,6 +52,7 @@ yesBtn.addEventListener('click', () => {
 	yesBtn.style.transform = `scale(1)`;
   }, 5000);
 });
+
 function generateHearts() {
   for (let i = 0; i < 15; i++) {
     const emoji = document.createElement('div');
@@ -67,3 +68,4 @@ function generateHearts() {
 
     setTimeout(() => emoji.remove(), 2000);
   }
+}
