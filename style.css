@@ -4,7 +4,7 @@
 
 body {
   font-family: "Poppins", sans-serif;
-  background: linear-gradient(135deg, #f63ba5, #b9c5ef);
+  background: linear-gradient(135deg, #b87de2, #ffffff);
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -16,7 +16,7 @@ body {
 }
 
 .card {
-  background: #fff;
+  background: linear-gradient(135deg, #ffffff, #b87de2);
   border-radius: 20px;
   box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
   padding: 60px 40px;
@@ -33,7 +33,7 @@ body {
 }
 
 h1 {
-  color: #fb5ba3;
+  color: #0a0af4;
   font-size: 1.6rem;
   margin-bottom: 1rem;
 }
@@ -49,14 +49,14 @@ input {
   width: 100%;
   padding: 10px 14px;
   border-radius: 10px;
-  border: 1px solid #d1d5db;
+  border: 1px solid #0a0af4;
   font-size: 1rem;
   outline: none;
   transition: border-color 0.2s ease;
 }
 
 input:focus {
-  border-color: #db2777;
+  border-color: #0a0af4;
 }
 
 button {
@@ -69,15 +69,15 @@ button {
 }
 
 #submitName {
-  background-color: #f472b6;
+  background-color: #0a0af4;
   color: white;
   width: 100%;
   margin-top: 1rem;
 }
 
 #submitName:hover {
-  background-color: #ec4899;
-  box-shadow: 0 4px 10px rgba(244, 114, 182, 0.4);
+  background-color: #0a0af4;
+  box-shadow: 0 4px 10px rgba(108, 144, 229, 0.4);
 }
 
 .btn-group {
@@ -88,18 +88,18 @@ button {
 }
 
 #yesBtn {
-  background-color: #f472b6;
+  background-color: #0a0af4;
   color: white;
-  box-shadow: 0 4px 10px rgba(244, 114, 182, 0.4);
+  box-shadow: 0 4px 10px rgba(16, 16, 16, 0.4);
 }
 
 #noBtn {
-  background-color: #e5e7eb;
-  color: #111827;
+  background-color: #0a0af4;
+  color: #ffffff;
 }
 
 #noBtn:hover {
-  background-color: #d1d5db;
+  background-color: #0a0af4;
 }
 
 .popup {
@@ -121,7 +121,7 @@ button {
 }
 
 .popup-content {
-  background: #fff;
+  background: #f1ecec;
   padding: 40px 70px;
   border-radius: 20px;
   text-align: center;
@@ -138,7 +138,7 @@ button {
 }
 
 .popup h2 {
-  color: #db2777;
+  color: #0a0af4;
   margin-bottom: 0.5rem;
 }
 
@@ -166,7 +166,7 @@ button {
   position: absolute;
   width: 22px;
   height: 22px;
-  background-color: #f472b6;
+  background-color: #ecccdd;
   border-radius: 50%;
 }
 
@@ -188,7 +188,7 @@ footer {
 }
 
 .footer a {
-  color: #db2777;
+  color: #351c27;
   text-decoration: none;
 }
 
@@ -209,4 +209,22 @@ footer {
   p { font-size: 0.95rem; }
   button { font-size: 0.9rem; padding: 8px 18px; }
   .popup-content { padding: 32px 28px; max-width: 90%; }
+}
+
+.middle-finger {
+  position: absolute;
+  font-size: 30px;
+  animation: fly 10s ease-out forwards;
+}
+
+@keyframes fly {
+  0% {
+    transform: translateY(0) rotate(0deg) scale(0.5);
+    opacity: 1;
+  }
+
+  100% {
+    transform: translateY(-150px) rotate(360deg) scale(1.5);
+    opacity: 0;
+  }
 }
