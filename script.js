@@ -41,7 +41,7 @@ noBtn.addEventListener('click', () => {
 
 yesBtn.addEventListener('click', () => {
   popup.classList.add('active');
-  popupTitle.textContent = `Makasih terlah menjadi BPO, ${nickname} 💕`;
+  popupTitle.textContent = `Makasih terlah menjadi BPO, ${nickname} `;
   popupMsg.textContent = `tapi kamu kntol`;
   generateHearts();
   setTimeout(() => {
@@ -52,7 +52,6 @@ yesBtn.addEventListener('click', () => {
 	yesBtn.style.transform = `scale(1)`;
   }, 5000);
 });
-
 function generateHearts() {
   for (let i = 0; i < 15; i++) {
     const emoji = document.createElement('div');
